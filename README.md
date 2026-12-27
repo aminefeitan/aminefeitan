@@ -1,7 +1,6 @@
-# Bonjour, je suis Amine Rachidi 👋
+# Bonjour, je suis RACHIDI Amine  👋
 
-🎓 Étudiant ingénieur en **Génie Logiciel à l’ENSIASD**  
-💻 Développeur **Backend Java / Spring Boot** et Full Stack  
+🎓 Étudiant ingénieur en **Génie Logiciel à l’ENSIASD**   
 🇲🇦 Maroc
 
 Je m’intéresse particulièrement à la conception et au développement d’applications robustes, aux API REST, à l’architecture logicielle et à l’intégration de solutions d’intelligence artificielle.
